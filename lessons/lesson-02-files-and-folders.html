@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 2 — Managing Files & Folders | IC3 Spark</title>
+<link href="../assets/vendor/fonts/fredoka.css" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/reveal/reveal.css">
+<link rel="stylesheet" href="../assets/ic3-theme.css">
+<link rel="stylesheet" href="../assets/ic3-graphics.css">
+</head>
+<body>
+<div class="reveal"><div class="slides">
+
+<!-- TITLE -->
+<section data-background-gradient="linear-gradient(160deg,#eafff2,#e6f1ff)">
+  <div class="ic3-title">
+    <span class="course">⚡ IC3 SPARK · DIGITAL LITERACY</span>
+    <div data-sparky="lg" class="anim-bob" style="margin:.2em auto;"></div>
+    <span class="ic3-tag">Lesson 2</span>
+    <h1>Managing Files &amp; Folders</h1>
+    <p class="subtitle">Keep your computer tidy like a super-organizer! 🗂️</p>
+  </div>
+</section>
+
+<!-- AGENDA -->
+<section>
+  <span class="ic3-tag blue">Today's Adventure</span>
+  <h2>What we'll learn today 🗺️</h2>
+  <div class="ic3-grid cols-3">
+    <div class="ic3-tile green anim-pop"><span class="emoji">🪟</span><span class="label">Parts of a window</span></div>
+    <div class="ic3-tile blue anim-pop d1"><span class="emoji">📄</span><span class="label">Files &amp; folders</span></div>
+    <div class="ic3-tile purple anim-pop d2"><span class="emoji">🏷️</span><span class="label">File types</span></div>
+    <div class="ic3-tile orange anim-pop d3"><span class="emoji">✋</span><span class="label">Move, copy, rename</span></div>
+    <div class="ic3-tile pink anim-pop d4"><span class="emoji">☑️</span><span class="label">Selecting things</span></div>
+    <div class="ic3-tile teal anim-pop d5"><span class="emoji">🗑️</span><span class="label">The Recycle Bin</span></div>
+  </div>
+</section>
+
+<!-- PART 1: TYPICAL WINDOW -->
+<section data-background-gradient="linear-gradient(160deg,#eafff2,#f3faf5)">
+  <div class="ic3-divider">
+    <span class="ic3-tag">Part 1</span>
+    <h2>Looking at a Typical Window 🪟</h2>
+    <div data-sparky="md" class="anim-float"></div>
+  </div>
+</section>
+
+<section>
+  <h2>Meet File Explorer 📂</h2>
+  <p class="small">When you open a folder in Windows, it opens in a <strong>window</strong> called <em>File Explorer</em>. Let's learn its parts!</p>
+  <div class="win" style="max-width:760px;margin:.2em auto;">
+    <div class="titlebar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+      <span style="margin-left:8px;">📂 This PC › Documents</span></div>
+    <div class="content" style="padding:0;">
+      <div style="display:flex;gap:6px;padding:8px 12px;background:#f7f9fc;font-size:.9em;border-bottom:1px solid #e3ecf4;">
+        <span>🏠 Home</span><span>📋 Cut</span><span>📑 Copy</span><span>🗑️ Delete</span><span>🔤 Rename</span>
+      </div>
+      <div style="display:flex;">
+        <div style="flex:0 0 30%;background:#f2f6fb;padding:10px;font-size:.95em;border-right:1px solid #e3ecf4;">
+          ⭐ Quick access<br>📂 Desktop<br>📂 Documents<br>📂 Pictures<br>💾 This PC
+        </div>
+        <div style="flex:1;padding:10px;">
+          📁 School &nbsp; 📁 Photos<br>📄 Story.docx &nbsp; 🖼️ Cat.jpg<br>🎵 Song.mp3 &nbsp; 📊 Math.xlsx
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="center smaller t-muted fragment">Title bar • Toolbar • Navigation pane (left) • File list (right)</p>
+</section>
+
+<section>
+  <h2>The main parts 🔍</h2>
+  <ul class="clean big">
+    <li class="fragment"><span class="ic3-step">1</span><strong>Title bar:</strong> shows where you are, with minimize — / maximize ☐ / close ✕.</li>
+    <li class="fragment"><span class="ic3-step">2</span><strong>Toolbar:</strong> buttons for Cut, Copy, Rename, Delete and more. 🛠️</li>
+    <li class="fragment"><span class="ic3-step">3</span><strong>Address bar:</strong> the "you are here" path. 📍</li>
+    <li class="fragment"><span class="ic3-step">4</span><strong>Navigation pane:</strong> the list of places on the left. 🧭</li>
+    <li class="fragment"><span class="ic3-step">5</span><strong>File list:</strong> the big area showing your files &amp; folders. 📄📁</li>
+  </ul>
+</section>
+
+<!-- PART 2: FILES & FOLDERS -->
+<section>
+  <span class="ic3-tag orange">Part 2</span>
+  <h2>What are Files &amp; Folders? 📄📁</h2>
+  <div class="ic3-cols">
+    <div>
+      <div class="ic3-callout key anim-pop"><span class="ico">📄</span><div class="body"><b>File</b>One single thing you save — a photo, a story, a song or a game.</div></div>
+      <div class="ic3-callout tip anim-pop d2"><span class="ico">📁</span><div class="body"><b>Folder</b>A container that holds files (and even other folders) to keep them tidy.</div></div>
+    </div>
+    <div class="center">
+      <div style="font-size:2.6em;" class="anim-float">📁</div>
+      <p class="smaller t-muted">A folder is like a backpack pocket — it keeps similar things together.</p>
+      <div style="font-size:1.8em;">📄 🖼️ 🎵</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Folders inside folders 🪆</h2>
+  <p class="small">Folders can hold other folders. This makes a neat <span class="ic3-term">tree</span> of your stuff.</p>
+  <div class="ic3-card" style="max-width:640px;margin:auto;text-align:left;font-size:.9em;">
+    <div class="fragment">📁 <strong>School</strong></div>
+    <div class="fragment" style="margin-left:1.4em;">📁 Math</div>
+    <div class="fragment" style="margin-left:2.8em;">📄 Homework.docx</div>
+    <div class="fragment" style="margin-left:2.8em;">📊 Grades.xlsx</div>
+    <div class="fragment" style="margin-left:1.4em;">📁 Art</div>
+    <div class="fragment" style="margin-left:2.8em;">🖼️ Painting.png</div>
+  </div>
+  <div class="ic3-callout fun fragment" style="margin-top:.4em;"><span class="ico">💡</span><div class="body"><b>Good habit</b>Give folders clear names so future-you can find things fast!</div></div>
+</section>
+
+<!-- PART 3: FILE TYPES -->
+<section data-background-gradient="linear-gradient(160deg,#f6f1ff,#f3faf5)">
+  <div class="ic3-divider">
+    <span class="ic3-tag purple">Part 3</span>
+    <h2>File Types &amp; Names 🏷️</h2>
+    <div data-sparky="md" class="anim-float"></div>
+  </div>
+</section>
+
+<section>
+  <h2>Every file has a name + a type 🏷️</h2>
+  <p class="center" style="font-size:1.3em;margin:.3em 0;">
+    <span class="t-blue"><strong>Dragon</strong></span><span class="t-muted">.</span><span class="t-orange"><strong>jpg</strong></span>
+  </p>
+  <div class="ic3-cols">
+    <div class="ic3-callout key"><span class="ico">🔤</span><div class="body"><b>Name</b>What YOU call it: "Dragon".</div></div>
+    <div class="ic3-callout tip"><span class="ico">🏷️</span><div class="body"><b>Extension</b>The last bit after the dot tells the computer the <em>type</em>: ".jpg" means a picture.</div></div>
+  </div>
+  <p class="center fragment small t-muted">The little picture (icon) also changes depending on the type. 🖼️</p>
+</section>
+
+<section>
+  <h2>Common file types 🗂️</h2>
+  <div class="ic3-grid cols-4">
+    <div class="ic3-tile blue anim-pop"><span class="emoji">📄</span><span class="label">.docx</span><span class="sub">Word document</span></div>
+    <div class="ic3-tile green anim-pop d1"><span class="emoji">📊</span><span class="label">.xlsx</span><span class="sub">Spreadsheet</span></div>
+    <div class="ic3-tile orange anim-pop d2"><span class="emoji">📽️</span><span class="label">.pptx</span><span class="sub">Slides</span></div>
+    <div class="ic3-tile pink anim-pop d3"><span class="emoji">🖼️</span><span class="label">.jpg / .png</span><span class="sub">Pictures</span></div>
+    <div class="ic3-tile purple anim-pop d4"><span class="emoji">🎵</span><span class="label">.mp3</span><span class="sub">Music</span></div>
+    <div class="ic3-tile teal anim-pop d5"><span class="emoji">🎬</span><span class="label">.mp4</span><span class="sub">Video</span></div>
+    <div class="ic3-tile anim-pop d5"><span class="emoji">📕</span><span class="label">.pdf</span><span class="sub">Read-only doc</span></div>
+    <div class="ic3-tile green anim-pop d5"><span class="emoji">🗜️</span><span class="label">.zip</span><span class="sub">Squished files</span></div>
+  </div>
+</section>
+
+<!-- PART 4: WORKING WITH FILES -->
+<section>
+  <span class="ic3-tag green">Part 4</span>
+  <h2>Working with Files &amp; Folders ✋</h2>
+  <p class="small">You're the boss of your files! Here are the super moves:</p>
+  <div class="ic3-grid cols-2">
+    <div class="ic3-tile green anim-pop"><span class="emoji">➕</span><span class="label">Create new</span><span class="sub">Right-click ▸ New</span></div>
+    <div class="ic3-tile blue anim-pop d1"><span class="emoji">🔤</span><span class="label">Rename</span><span class="sub">Press F2 or right-click ▸ Rename</span></div>
+    <div class="ic3-tile orange anim-pop d2"><span class="emoji">📑</span><span class="label">Copy &amp; Paste</span><span class="sub">Make a twin (Ctrl+C, Ctrl+V)</span></div>
+    <div class="ic3-tile purple anim-pop d3"><span class="emoji">✂️</span><span class="label">Cut &amp; Paste = Move</span><span class="sub">(Ctrl+X, Ctrl+V)</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Copy vs. Move — what's the difference? 🤔</h2>
+  <div class="ic3-cols">
+    <div class="ic3-callout tip anim-pop"><span class="ico">📑</span><div class="body"><b>Copy</b>Leaves the original AND makes a twin somewhere else. Now you have <em>two</em>.</div></div>
+    <div class="ic3-callout warn anim-pop d2"><span class="ico">✂️</span><div class="body"><b>Move (Cut)</b>Picks the file up and puts it in a new place. You still have <em>one</em>.</div></div>
+  </div>
+  <p class="center fragment small"><span class="keycap">Ctrl</span>+<span class="keycap">C</span> copy &nbsp;•&nbsp; <span class="keycap">Ctrl</span>+<span class="keycap">X</span> cut &nbsp;•&nbsp; <span class="keycap">Ctrl</span>+<span class="keycap">V</span> paste</p>
+  <div class="ic3-callout fun fragment"><span class="ico">🖱️</span><div class="body"><b>Drag &amp; drop</b>You can also click a file and <em>drag</em> it into a folder!</div></div>
+</section>
+
+<!-- YOUR TURN -->
+<section data-background-gradient="linear-gradient(160deg,#fff6e9,#fff)">
+  <div class="ic3-yourturn anim-pop">
+    <h3>🙌 Your Turn!</h3>
+    <div class="steps">
+      <p>1️⃣ Make a <strong>new folder</strong> and name it "My Stuff". 📁</p>
+      <p>2️⃣ <strong>Copy</strong> a picture into it (Ctrl+C, Ctrl+V). 📑</p>
+      <p>3️⃣ <strong>Rename</strong> the copy to your name. 🔤</p>
+    </div>
+  </div>
+</section>
+
+<!-- PART 5: SELECTING -->
+<section data-background-gradient="linear-gradient(160deg,#e6f1ff,#f3faf5)">
+  <div class="ic3-divider">
+    <span class="ic3-tag blue">Part 5</span>
+    <h2>Selecting Files or Folders ☑️</h2>
+    <div data-sparky="md" class="anim-float"></div>
+  </div>
+</section>
+
+<section>
+  <h2>Pick one… or pick many! ☑️</h2>
+  <ul class="clean big">
+    <li class="fragment"><span class="ic3-step">1</span><strong>One file:</strong> just click it once. ✅</li>
+    <li class="fragment"><span class="ic3-step">2</span><strong>A group in a row:</strong> click the first, hold <span class="keycap">Shift</span>, click the last.</li>
+    <li class="fragment"><span class="ic3-step">3</span><strong>Pick &amp; choose:</strong> hold <span class="keycap">Ctrl</span> and click each one you want.</li>
+    <li class="fragment"><span class="ic3-step">4</span><strong>Select ALL:</strong> press <span class="keycap">Ctrl</span>+<span class="keycap">A</span>. 🎯</li>
+  </ul>
+  <div class="ic3-callout tip fragment"><span class="ico">💡</span><div class="body"><b>Why select many?</b>So you can move, copy or delete a whole bunch at once — super fast!</div></div>
+</section>
+
+<!-- PART 6: RECYCLE BIN -->
+<section>
+  <span class="ic3-tag teal">Part 6</span>
+  <h2>The Recycle Bin 🗑️</h2>
+  <div class="ic3-cols">
+    <div>
+      <p>When you <strong>delete</strong> a file, it doesn't vanish — it goes to the <em>Recycle Bin</em> first. Like a trash can you can still reach into!</p>
+      <ul class="big">
+        <li class="fragment">↩️ <strong>Restore</strong> brings a file back.</li>
+        <li class="fragment">🧹 <strong>Empty Recycle Bin</strong> deletes for good.</li>
+      </ul>
+    </div>
+    <div class="center">
+      <div style="font-size:3em;" class="anim-float">🗑️</div>
+      <p class="smaller t-muted">Your computer's "undo" for deleting.</p>
+    </div>
+  </div>
+  <div class="ic3-callout warn fragment"><span class="ico">⚠️</span><div class="body"><b>Careful!</b>Once the bin is emptied, files are really gone. Check before you empty it!</div></div>
+</section>
+
+<!-- RECAP -->
+<section data-background-gradient="linear-gradient(160deg,#eafff2,#e6f1ff)">
+  <h2 class="center">Let's Recap! 🌟</h2>
+  <div class="ic3-grid cols-2">
+    <div class="ic3-callout key anim-pop"><span class="ico">🪟</span><div class="body"><b>File Explorer</b>Title bar, toolbar, navigation pane and file list.</div></div>
+    <div class="ic3-callout tip anim-pop d1"><span class="ico">📄📁</span><div class="body"><b>Files &amp; folders</b>Files are single items; folders hold them. The extension shows the type.</div></div>
+    <div class="ic3-callout fun anim-pop d2"><span class="ico">✋</span><div class="body"><b>Super moves</b>Create, rename, copy (twin) and cut/move.</div></div>
+    <div class="ic3-callout warn anim-pop d3"><span class="ico">🗑️</span><div class="body"><b>Recycle Bin</b>Deleted files wait here — restore them or empty for good.</div></div>
+  </div>
+  <p class="center fragment t-green"><strong>Quiz time! 🧠⚡</strong></p>
+</section>
+
+<!-- QUIZ -->
+<section data-background-gradient="linear-gradient(160deg,#f6f1ff,#e6f1ff)">
+  <div class="ic3-divider">
+    <span class="ic3-tag purple">Quiz Time!</span>
+    <h2>Show what you know 🏆</h2>
+    <div data-sparky="md" class="anim-wiggle"></div>
+    <p class="small t-muted">Click the answer you think is correct.</p>
+  </div>
+</section>
+
+<section class="quiz-q">
+  <span class="quiz-qnum">Question 1 of 8</span>
+  <h2>What is a folder?</h2>
+  <div class="q-options">
+    <button class="q-option" data-correct>A container that holds files</button>
+    <button class="q-option">A type of picture</button>
+    <button class="q-option">A button on the keyboard</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q" data-explain="The window for browsing files is called File Explorer.">
+  <span class="quiz-qnum">Question 2 of 8</span>
+  <h2>What is the Windows window for browsing files called?</h2>
+  <div class="q-options">
+    <button class="q-option">Recycle Bin</button>
+    <button class="q-option" data-correct>File Explorer</button>
+    <button class="q-option">Start menu</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q" data-explain="The part after the dot is the extension and shows the file type.">
+  <span class="quiz-qnum">Question 3 of 8</span>
+  <h2>In "Dragon.jpg", what does the ".jpg" part tell us?</h2>
+  <div class="q-options">
+    <button class="q-option">The size of the file</button>
+    <button class="q-option" data-correct>The type of file (a picture)</button>
+    <button class="q-option">Who made the file</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q">
+  <span class="quiz-qnum">Question 4 of 8</span>
+  <h2>Which keyboard combo COPIES a file?</h2>
+  <div class="q-options">
+    <button class="q-option">Ctrl + X</button>
+    <button class="q-option" data-correct>Ctrl + C</button>
+    <button class="q-option">Ctrl + A</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q" data-explain="Cut + paste moves the file — you still have just one.">
+  <span class="quiz-qnum">Question 5 of 8</span>
+  <h2>What does CUT and paste do?</h2>
+  <div class="q-options">
+    <button class="q-option">Makes two copies</button>
+    <button class="q-option" data-correct>Moves the file to a new place</button>
+    <button class="q-option">Deletes the file forever</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q">
+  <span class="quiz-qnum">Question 6 of 8</span>
+  <h2>How do you select ALL files in a folder?</h2>
+  <div class="q-options">
+    <button class="q-option" data-correct>Press Ctrl + A</button>
+    <button class="q-option">Press the spacebar</button>
+    <button class="q-option">Double-click the wallpaper</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q">
+  <span class="quiz-qnum">Question 7 of 8</span>
+  <h2>When you delete a file, where does it go first?</h2>
+  <div class="q-options">
+    <button class="q-option">To the printer</button>
+    <button class="q-option" data-correct>To the Recycle Bin</button>
+    <button class="q-option">To the internet</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q" data-explain="Restore brings a deleted file back out of the bin.">
+  <span class="quiz-qnum">Question 8 of 8</span>
+  <h2>How do you get a file back from the Recycle Bin?</h2>
+  <div class="q-options">
+    <button class="q-option">Empty the bin</button>
+    <button class="q-option" data-correct>Right-click it and choose Restore</button>
+    <button class="q-option">Turn off the computer</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<!-- RESULT -->
+<section class="quiz-result" data-background-gradient="linear-gradient(160deg,#eafff2,#fff6e9)">
+  <div data-sparky="md" class="anim-bob"></div>
+  <h2>Quiz Complete! 🎉</h2>
+  <div class="big-score"><span data-score>0</span>/<span data-total>8</span></div>
+  <div class="stars">⭐⭐⭐⭐⭐</div>
+  <p class="msg">Great job!</p>
+</section>
+
+<!-- CLOSING -->
+<section data-background-gradient="linear-gradient(160deg,#e6f1ff,#eafff2)">
+  <div class="ic3-title">
+    <div data-sparky="lg" class="anim-bob"></div>
+    <h2>You finished Lesson 2! 🏆</h2>
+    <p class="subtitle">You're a file-organizing champion!</p>
+    <p style="margin-top:.6em;"><a class="ic3-btn ghost" href="lesson-01-operating-systems.html">← Back</a>
+       <a class="ic3-btn" href="../index.html">🏠 Course Home</a>
+       <a class="ic3-btn blue" href="lesson-03-computer-hardware.html">Next: Hardware →</a></p>
+  </div>
+</section>
+
+</div></div>
+<script src="../assets/vendor/reveal/reveal.js"></script>
+<script src="../assets/ic3-quiz.js"></script>
+<script src="../assets/ic3-deck.js"></script>
+</body>
+</html>

@@ -1,0 +1,334 @@
+/* =====================================================================
+   IC3 Spark — Kid-Friendly Reveal.js Theme
+   Shared across all 11 lesson decks. Bright, rounded, high-contrast.
+   ===================================================================== */
+
+:root {
+  --ic3-green:      #2e9e4f;
+  --ic3-green-dk:   #1f7a3c;
+  --ic3-green-lt:   #8ce0a4;
+  --ic3-blue:       #2c8ef0;
+  --ic3-blue-dk:    #1565c0;
+  --ic3-orange:     #ff9f1c;
+  --ic3-red:        #ef476f;
+  --ic3-purple:     #7c5cff;
+  --ic3-pink:       #ff70a6;
+  --ic3-yellow:     #ffd23f;
+  --ic3-teal:       #06b6d4;
+  --ic3-ink:        #243b53;
+  --ic3-ink-soft:   #486581;
+  --ic3-paper:      #ffffff;
+  --ic3-cream:      #f3faf5;
+  --ic3-shadow:     0 10px 30px rgba(36, 59, 83, .18);
+  --ic3-shadow-sm:  0 4px 12px rgba(36, 59, 83, .14);
+  --ic3-radius:     22px;
+  --ic3-radius-sm:  14px;
+}
+
+/* ---------- Base deck ---------- */
+.reveal {
+  font-family: 'Fredoka', 'Baloo 2', 'Segoe UI', system-ui, sans-serif;
+  font-size: 34px;
+  font-weight: 400;
+  color: var(--ic3-ink);
+}
+
+.reveal-viewport {
+  background:
+    radial-gradient(1200px 600px at 12% -10%, #e7f7ec 0%, rgba(231,247,236,0) 60%),
+    radial-gradient(1100px 700px at 100% 0%, #e6f1ff 0%, rgba(230,241,255,0) 55%),
+    linear-gradient(160deg, #fbfffc 0%, #eef7ff 100%);
+}
+
+.reveal .slides { text-align: left; }
+.reveal .slides section { line-height: 1.35; }
+
+/* ---------- Headings ---------- */
+.reveal h1, .reveal h2, .reveal h3, .reveal h4 {
+  font-family: 'Fredoka', 'Baloo 2', sans-serif;
+  font-weight: 700;
+  color: var(--ic3-ink);
+  line-height: 1.1;
+  margin: 0 0 .4em 0;
+  text-transform: none;
+  letter-spacing: .2px;
+}
+.reveal h1 { font-size: 2.0em; }
+.reveal h2 { font-size: 1.5em; }
+.reveal h3 { font-size: 1.15em; }
+.reveal p  { margin: .5em 0; }
+
+.reveal a { color: var(--ic3-blue-dk); text-decoration: none; }
+
+.reveal strong, .reveal b { color: var(--ic3-green-dk); font-weight: 700; }
+.reveal em { color: var(--ic3-purple); font-style: normal; font-weight: 600; }
+
+/* ---------- Lists ---------- */
+.reveal ul, .reveal ol { display: inline-block; margin: .4em 0 .4em 1em; }
+.reveal li { margin: .35em 0; }
+.reveal ul.clean { list-style: none; margin-left: 0; }
+.reveal ul.clean li { padding-left: .2em; }
+.reveal ul.big li { font-size: 1.05em; }
+
+/* ---------- Controls / progress / bullets ---------- */
+.reveal .controls { color: var(--ic3-green); }
+.reveal .progress { color: var(--ic3-green); height: 8px; }
+.reveal .progress span { background: linear-gradient(90deg, var(--ic3-green), var(--ic3-teal)); }
+.reveal .slide-number { background: var(--ic3-green-dk); border-radius: 8px; font-size: 14px; }
+
+/* =====================================================================
+   Reusable kid-friendly components
+   ===================================================================== */
+
+/* Eyebrow / lesson tag */
+.ic3-tag {
+  display: inline-block;
+  background: var(--ic3-green);
+  color: #fff;
+  font-weight: 600;
+  font-size: .55em;
+  letter-spacing: 1px;
+  padding: .25em .9em;
+  border-radius: 999px;
+  box-shadow: var(--ic3-shadow-sm);
+  text-transform: uppercase;
+}
+.ic3-tag.blue   { background: var(--ic3-blue); }
+.ic3-tag.orange { background: var(--ic3-orange); }
+.ic3-tag.purple { background: var(--ic3-purple); }
+.ic3-tag.pink   { background: var(--ic3-pink); }
+
+/* Big friendly card */
+.ic3-card {
+  background: var(--ic3-paper);
+  border-radius: var(--ic3-radius);
+  box-shadow: var(--ic3-shadow);
+  padding: .8em 1em;
+  border: 3px solid #eaf4ee;
+}
+
+/* Grid of cards */
+.ic3-grid {
+  display: grid;
+  gap: 26px;
+  grid-template-columns: repeat(var(--cols, 3), 1fr);
+  align-items: stretch;
+}
+.ic3-grid.cols-2 { --cols: 2; }
+.ic3-grid.cols-3 { --cols: 3; }
+.ic3-grid.cols-4 { --cols: 4; }
+
+/* Icon tile (emoji + label) */
+.ic3-tile {
+  background: var(--ic3-paper);
+  border-radius: var(--ic3-radius);
+  box-shadow: var(--ic3-shadow-sm);
+  padding: .7em .6em;
+  text-align: center;
+  border: 3px solid #eef3f8;
+}
+.ic3-tile .emoji { font-size: 1.9em; display: block; line-height: 1.1; }
+.ic3-tile .label { font-weight: 600; font-size: .8em; color: var(--ic3-ink); margin-top: .2em; }
+.ic3-tile .sub   { font-size: .58em; color: var(--ic3-ink-soft); display: block; margin-top: .15em; }
+
+.ic3-tile.green  { border-color: var(--ic3-green-lt);  background: #f1fbf4; }
+.ic3-tile.blue   { border-color: #bcdcff;  background: #f1f8ff; }
+.ic3-tile.orange { border-color: #ffe1b0;  background: #fff8ee; }
+.ic3-tile.purple { border-color: #d8ccff;  background: #f6f3ff; }
+.ic3-tile.pink   { border-color: #ffc8dd;  background: #fff2f7; }
+.ic3-tile.teal   { border-color: #b6ecf5;  background: #eefcff; }
+
+/* Callout boxes */
+.ic3-callout {
+  border-radius: var(--ic3-radius);
+  padding: .65em .95em;
+  box-shadow: var(--ic3-shadow-sm);
+  display: flex;
+  gap: .6em;
+  align-items: flex-start;
+  font-size: .9em;
+}
+.ic3-callout .ico { font-size: 1.6em; line-height: 1; flex: 0 0 auto; }
+.ic3-callout .body { text-align: left; }
+.ic3-callout .body b { display: block; margin-bottom: .1em; }
+
+.ic3-callout.tip    { background: #eafaf0; border: 3px solid var(--ic3-green-lt); }
+.ic3-callout.try    { background: #fff6e9; border: 3px solid #ffd591; }
+.ic3-callout.warn   { background: #ffeef2; border: 3px solid #ffb3c7; }
+.ic3-callout.key    { background: #eef4ff; border: 3px solid #bcd6ff; }
+.ic3-callout.fun    { background: #f6f1ff; border: 3px solid #d6c6ff; }
+
+/* "Your Turn" activity banner */
+.ic3-yourturn {
+  background: linear-gradient(135deg, var(--ic3-orange), #ffb84d);
+  color: #5a3500;
+  border-radius: var(--ic3-radius);
+  box-shadow: var(--ic3-shadow);
+  padding: .7em 1em;
+}
+.ic3-yourturn h3 { color: #6b3e00; margin-bottom: .2em; }
+.ic3-yourturn .steps { font-size: .9em; }
+
+/* Vocabulary / key term chip */
+.ic3-term {
+  display: inline-block;
+  background: var(--ic3-yellow);
+  color: #6b4e00;
+  font-weight: 700;
+  padding: .05em .45em;
+  border-radius: 8px;
+}
+
+/* Pill / step badge */
+.ic3-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5em; height: 1.5em;
+  border-radius: 50%;
+  background: var(--ic3-blue);
+  color: #fff;
+  font-weight: 700;
+  font-size: .8em;
+  margin-right: .4em;
+  flex: 0 0 auto;
+}
+
+/* Section divider slide */
+.ic3-divider { text-align: center; }
+.ic3-divider h2 { font-size: 2.1em; }
+.ic3-divider .ic3-tag { font-size: .4em; }
+
+/* Title slide */
+.ic3-title { text-align: center; }
+.ic3-title h1 { font-size: 2.4em; margin-top: .25em; }
+.ic3-title .subtitle { font-size: .95em; color: var(--ic3-ink-soft); font-weight: 600; }
+.ic3-title .course { font-size: .6em; color: var(--ic3-green-dk); font-weight: 700; letter-spacing: 2px; }
+
+/* Helper text colors */
+.t-green  { color: var(--ic3-green-dk) !important; }
+.t-blue   { color: var(--ic3-blue-dk) !important; }
+.t-orange { color: #c9760a !important; }
+.t-purple { color: var(--ic3-purple) !important; }
+.t-pink   { color: #d63384 !important; }
+.t-muted  { color: var(--ic3-ink-soft) !important; }
+.center   { text-align: center !important; }
+.small    { font-size: .8em; }
+.smaller  { font-size: .68em; }
+.mt0 { margin-top: 0 !important; }
+
+/* Two-column layout */
+.ic3-cols { display: flex; gap: 30px; align-items: center; }
+.ic3-cols > * { flex: 1; }
+.ic3-cols.top { align-items: flex-start; }
+
+/* Footer brand strip on every slide handled by deck.js (optional) */
+.ic3-brand {
+  position: fixed;
+  bottom: 14px; left: 18px;
+  font-size: 15px; font-weight: 600;
+  color: var(--ic3-green-dk);
+  opacity: .55;
+  z-index: 30;
+  font-family: 'Fredoka', sans-serif;
+}
+
+/* =====================================================================
+   QUIZ
+   ===================================================================== */
+.reveal .quiz-q { text-align: center; }
+.quiz-qnum {
+  display: inline-block;
+  background: var(--ic3-purple);
+  color: #fff; font-weight: 700; font-size: .55em;
+  padding: .3em 1em; border-radius: 999px; letter-spacing: 1px;
+  margin-bottom: .3em;
+}
+.quiz-q h2 { font-size: 1.35em; margin-bottom: .7em; }
+.q-options {
+  display: grid; gap: 16px;
+  max-width: 16em; margin: 0 auto;
+}
+.q-option {
+  font-family: inherit;
+  font-size: .82em;
+  font-weight: 600;
+  text-align: left;
+  color: var(--ic3-ink);
+  background: var(--ic3-paper);
+  border: 3px solid #d9e6f2;
+  border-radius: var(--ic3-radius-sm);
+  padding: .55em .9em;
+  cursor: pointer;
+  box-shadow: var(--ic3-shadow-sm);
+  transition: transform .12s ease, border-color .12s ease, background .12s ease;
+  display: flex; align-items: center; gap: .6em;
+}
+.q-option .pick {
+  flex: 0 0 auto;
+  width: 1.4em; height: 1.4em; border-radius: 50%;
+  background: #eef3f8; color: var(--ic3-ink-soft);
+  display: inline-flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: .85em;
+}
+.q-option:hover:not(.locked) { transform: translateY(-3px); border-color: var(--ic3-blue); }
+.q-option.correct {
+  background: #e7f9ee; border-color: var(--ic3-green);
+}
+.q-option.correct .pick { background: var(--ic3-green); color: #fff; }
+.q-option.wrong {
+  background: #ffeef2; border-color: var(--ic3-red);
+}
+.q-option.wrong .pick { background: var(--ic3-red); color: #fff; }
+.q-option.locked { cursor: default; }
+.q-option.dim { opacity: .55; }
+
+.q-feedback {
+  margin-top: .7em;
+  min-height: 1.4em;
+  font-weight: 700;
+  font-size: .8em;
+  opacity: 0;
+  transition: opacity .2s ease;
+}
+.q-feedback.show { opacity: 1; }
+.q-feedback.ok   { color: var(--ic3-green-dk); }
+.q-feedback.no   { color: var(--ic3-red); }
+
+/* Live score badge */
+.quiz-score-badge {
+  position: fixed;
+  top: 16px; right: 18px;
+  background: var(--ic3-green);
+  color: #fff; font-weight: 700; font-size: 18px;
+  padding: .35em .8em; border-radius: 999px;
+  box-shadow: var(--ic3-shadow-sm);
+  z-index: 40;
+  display: none;
+}
+.quiz-score-badge.show { display: inline-block; }
+
+/* Result slide */
+.quiz-result { text-align: center; }
+.quiz-result .big-score {
+  font-size: 3.2em; font-weight: 700; color: var(--ic3-green-dk);
+  line-height: 1;
+}
+.quiz-result .stars { font-size: 2.2em; letter-spacing: .1em; }
+.quiz-result .msg { font-size: 1.1em; font-weight: 600; color: var(--ic3-ink); }
+
+/* Buttons (links) */
+.ic3-btn {
+  display: inline-flex; align-items: center; gap: .4em;
+  background: var(--ic3-green); color: #fff !important;
+  font-weight: 700; font-size: .8em;
+  padding: .5em 1.1em; border-radius: 999px;
+  box-shadow: var(--ic3-shadow-sm);
+  transition: transform .12s ease;
+}
+.ic3-btn:hover { transform: translateY(-3px); }
+.ic3-btn.blue { background: var(--ic3-blue); }
+.ic3-btn.ghost { background: #fff; color: var(--ic3-green-dk) !important; border: 3px solid var(--ic3-green-lt); }
+
+/* Make fragments a touch smoother */
+.reveal .slides section .fragment { transition: all .35s ease; }

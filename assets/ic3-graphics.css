@@ -1,0 +1,168 @@
+/* =====================================================================
+   IC3 Spark — Graphics & Animations
+   Reusable keyframe animations + SVG illustration helpers.
+   ===================================================================== */
+
+/* ---------- Keyframes ---------- */
+@keyframes ic3-float {
+  0%,100% { transform: translateY(0); }
+  50%     { transform: translateY(-14px); }
+}
+@keyframes ic3-float-soft {
+  0%,100% { transform: translateY(0); }
+  50%     { transform: translateY(-7px); }
+}
+@keyframes ic3-bob {
+  0%,100% { transform: translateY(0) rotate(-2deg); }
+  50%     { transform: translateY(-10px) rotate(2deg); }
+}
+@keyframes ic3-pop {
+  0%   { transform: scale(.4); opacity: 0; }
+  70%  { transform: scale(1.12); opacity: 1; }
+  100% { transform: scale(1); }
+}
+@keyframes ic3-wiggle {
+  0%,100% { transform: rotate(0deg); }
+  25%     { transform: rotate(-7deg); }
+  75%     { transform: rotate(7deg); }
+}
+@keyframes ic3-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes ic3-pulse {
+  0%,100% { transform: scale(1); }
+  50%     { transform: scale(1.08); }
+}
+@keyframes ic3-blink {
+  0%,90%,100% { transform: scaleY(1); }
+  95%         { transform: scaleY(.1); }
+}
+@keyframes ic3-dash {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes ic3-rise {
+  from { transform: translateY(24px); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+@keyframes ic3-twinkle {
+  0%,100% { opacity: .3; transform: scale(.8); }
+  50%     { opacity: 1;  transform: scale(1.2); }
+}
+@keyframes ic3-confetti-fall {
+  0%   { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(110vh) rotate(720deg); opacity: 1; }
+}
+
+/* ---------- Animation utility classes ---------- */
+.anim-float      { animation: ic3-float 4s ease-in-out infinite; }
+.anim-float-soft { animation: ic3-float-soft 3.5s ease-in-out infinite; }
+.anim-bob        { animation: ic3-bob 3.6s ease-in-out infinite; }
+.anim-pop        { animation: ic3-pop .5s cubic-bezier(.2,1.3,.5,1) both; }
+.anim-wiggle     { animation: ic3-wiggle 2.5s ease-in-out infinite; }
+.anim-spin       { animation: ic3-spin 9s linear infinite; }
+.anim-spin-fast  { animation: ic3-spin 2.2s linear infinite; }
+.anim-pulse      { animation: ic3-pulse 2.4s ease-in-out infinite; }
+.anim-rise       { animation: ic3-rise .6s ease both; }
+.anim-twinkle    { animation: ic3-twinkle 2s ease-in-out infinite; }
+
+/* Stagger helpers */
+.d1 { animation-delay: .15s; }
+.d2 { animation-delay: .30s; }
+.d3 { animation-delay: .45s; }
+.d4 { animation-delay: .60s; }
+.d5 { animation-delay: .75s; }
+
+/* ---------- Sparky the mascot ---------- */
+.sparky { display: inline-block; }
+.sparky.lg { width: 230px; }
+.sparky.md { width: 150px; }
+.sparky.sm { width: 95px;  }
+.sparky .eye   { transform-origin: center; animation: ic3-blink 5s infinite; }
+.sparky .ear   { animation: ic3-twinkle 2.4s ease-in-out infinite; }
+.sparky .bolt  { transform-origin: center; animation: ic3-pulse 2s ease-in-out infinite; }
+
+/* ---------- Generic SVG illustration sizing ---------- */
+.ic3-illus { display: block; margin: 0 auto; }
+.ic3-illus.full { width: 100%; height: auto; }
+
+/* Draw-on stroke effect (apply to a path) */
+.draw-on {
+  stroke-dasharray: 600;
+  stroke-dashoffset: 600;
+  animation: ic3-dash 1.6s ease forwards;
+}
+
+/* ---------- Confetti (quiz celebration) ---------- */
+.ic3-confetti {
+  position: fixed; inset: 0;
+  pointer-events: none; overflow: hidden;
+  z-index: 60; display: none;
+}
+.ic3-confetti.go { display: block; }
+.ic3-confetti i {
+  position: absolute;
+  width: 12px; height: 18px;
+  top: -20px;
+  border-radius: 3px;
+  animation: ic3-confetti-fall linear forwards;
+}
+
+/* ---------- Little decorative blobs ---------- */
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2px);
+  opacity: .35;
+  z-index: -1;
+}
+
+/* Floating emoji decorations */
+.float-emoji { position: absolute; font-size: 2.2em; opacity: .9; }
+
+/* Keyboard key cap look */
+.keycap {
+  display: inline-block;
+  background: #fff;
+  border: 2px solid #cfd9e4;
+  border-bottom-width: 4px;
+  border-radius: 8px;
+  padding: .05em .45em;
+  font-size: .8em;
+  font-weight: 700;
+  color: var(--ic3-ink);
+  box-shadow: 0 1px 0 #b9c6d4;
+}
+
+/* Mini window chrome (used in many lessons) */
+.win {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: var(--ic3-shadow);
+  overflow: hidden;
+  border: 1px solid #e3ecf4;
+  text-align: left;
+}
+.win .titlebar {
+  background: linear-gradient(90deg, #eef4fb, #e3eef9);
+  display: flex; align-items: center; gap: 8px;
+  padding: 8px 12px;
+  font-size: .55em; font-weight: 600; color: var(--ic3-ink-soft);
+}
+.win .dot { width: 13px; height: 13px; border-radius: 50%; }
+.win .dot.r { background: #ff5f57; }
+.win .dot.y { background: #febc2e; }
+.win .dot.g { background: #28c840; }
+.win .content { padding: 14px 16px; font-size: .62em; }
+
+/* Ribbon (Office lessons) */
+.ribbon {
+  display: flex; gap: 6px; flex-wrap: wrap;
+  background: #f7f9fc; padding: 8px; border-radius: 10px;
+  font-size: .5em;
+}
+.ribbon .tab {
+  padding: .25em .7em; border-radius: 6px; font-weight: 600;
+  color: var(--ic3-ink-soft);
+}
+.ribbon .tab.active { background: var(--ic3-green); color: #fff; }

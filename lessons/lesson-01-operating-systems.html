@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 1 — Operating Systems Basics | IC3 Spark</title>
+<link href="../assets/vendor/fonts/fredoka.css" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/reveal/reveal.css">
+<link rel="stylesheet" href="../assets/ic3-theme.css">
+<link rel="stylesheet" href="../assets/ic3-graphics.css">
+</head>
+<body>
+<div class="reveal"><div class="slides">
+
+<!-- ============ TITLE ============ -->
+<section data-background-gradient="linear-gradient(160deg,#eafff2,#e6f1ff)">
+  <div class="ic3-title">
+    <span class="course">⚡ IC3 SPARK · DIGITAL LITERACY</span>
+    <div data-sparky="lg" class="anim-bob" style="margin:.2em auto;"></div>
+    <span class="ic3-tag">Lesson 1</span>
+    <h1>Operating Systems Basics</h1>
+    <p class="subtitle">Meet the boss that makes your computer work! 💻</p>
+  </div>
+</section>
+
+<!-- ============ AGENDA ============ -->
+<section>
+  <span class="ic3-tag blue">Today's Adventure</span>
+  <h2>What we'll learn today 🗺️</h2>
+  <div class="ic3-grid cols-3" style="margin-top:.3em;">
+    <div class="ic3-tile green anim-pop">  <span class="emoji">🧠</span><span class="label">What is an operating system?</span></div>
+    <div class="ic3-tile blue anim-pop d1"> <span class="emoji">🛠️</span><span class="label">What does it do for us?</span></div>
+    <div class="ic3-tile purple anim-pop d2"><span class="emoji">🖥️</span><span class="label">The Windows 11 desktop</span></div>
+    <div class="ic3-tile orange anim-pop d3"><span class="emoji">🪟</span><span class="label">Working with windows</span></div>
+    <div class="ic3-tile pink anim-pop d4">  <span class="emoji">⚙️</span><span class="label">The Settings app</span></div>
+    <div class="ic3-tile teal anim-pop d5">  <span class="emoji">🎨</span><span class="label">Make it YOURS</span></div>
+  </div>
+</section>
+
+<!-- ============ SECTION: WHAT IS AN OS ============ -->
+<section data-background-gradient="linear-gradient(160deg,#eafff2,#f3faf5)">
+  <div class="ic3-divider">
+    <span class="ic3-tag">Part 1</span>
+    <h2>What is an Operating System? 🧠</h2>
+    <div data-sparky="md" class="anim-float"></div>
+  </div>
+</section>
+
+<section>
+  <h2>A computer needs a boss 👑</h2>
+  <div class="ic3-cols">
+    <div>
+      <p>Imagine a busy <strong>pizza shop</strong>. Someone has to take orders, tell the cooks what to make, and hand pizzas to customers.</p>
+      <p class="fragment">A computer is just like that! The <em>operating system</em> (or <strong>OS</strong>) is the <strong>manager</strong> that tells every part what to do.</p>
+      <div class="ic3-callout key fragment" style="margin-top:.4em;">
+        <span class="ico">🔑</span>
+        <div class="body"><b>Operating System (OS)</b>The main program that runs the computer and lets you use it.</div>
+      </div>
+    </div>
+    <div class="center">
+      <div style="font-size:3.2em;line-height:1.1;" class="anim-float">🍕</div>
+      <div style="font-size:2em;">👩‍🍳 ➡️ 🧑‍🤝‍🧑</div>
+      <p class="smaller t-muted">The manager keeps everyone working together.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>The OS starts the moment you turn on 🔘</h2>
+  <p>When you press the power button, the computer "wakes up" and <strong>loads the operating system</strong>. This is called <span class="ic3-term">booting up</span>.</p>
+  <div class="ic3-grid cols-4" style="margin-top:.5em;">
+    <div class="ic3-tile anim-pop"><span class="emoji">🔘</span><span class="label">1. Press power</span></div>
+    <div class="ic3-tile anim-pop d1"><span class="emoji">⏳</span><span class="label">2. It boots up</span></div>
+    <div class="ic3-tile anim-pop d2"><span class="emoji">🔐</span><span class="label">3. You sign in</span></div>
+    <div class="ic3-tile anim-pop d3"><span class="emoji">🖥️</span><span class="label">4. Desktop appears!</span></div>
+  </div>
+  <div class="ic3-callout tip fragment" style="margin-top:.5em;">
+    <span class="ico">💡</span>
+    <div class="body"><b>Signing in</b>Your username and password keep <em>your</em> stuff safe and private.</div>
+  </div>
+</section>
+
+<!-- ============ SECTION: WHAT OS DOES ============ -->
+<section>
+  <span class="ic3-tag orange">Part 2</span>
+  <h2>What does the OS do for us? 🛠️</h2>
+  <div class="ic3-grid cols-2" style="margin-top:.3em;">
+    <div class="ic3-tile green anim-pop">     <span class="emoji">🧩</span><span class="label">Runs your programs</span><span class="sub">Games, browsers, apps</span></div>
+    <div class="ic3-tile blue anim-pop d1">   <span class="emoji">🗂️</span><span class="label">Manages your files</span><span class="sub">Saves & finds your work</span></div>
+    <div class="ic3-tile orange anim-pop d2"> <span class="emoji">🖱️</span><span class="label">Talks to devices</span><span class="sub">Mouse, keyboard, printer</span></div>
+    <div class="ic3-tile purple anim-pop d3"> <span class="emoji">🛡️</span><span class="label">Keeps you safe</span><span class="sub">Passwords & updates</span></div>
+  </div>
+  <p class="center fragment small t-muted" style="margin-top:.5em;">It also gives you a friendly screen to look at — called the <strong>user interface</strong>. 🖼️</p>
+</section>
+
+<section>
+  <h2>Lots of devices, lots of operating systems 🌍</h2>
+  <p class="small">Almost every smart device has an OS. You've probably used several already!</p>
+  <div class="ic3-grid cols-3" style="margin-top:.3em;">
+    <div class="ic3-tile blue anim-pop">    <span class="emoji">🪟</span><span class="label">Windows</span><span class="sub">Most PCs & laptops</span></div>
+    <div class="ic3-tile anim-pop d1">      <span class="emoji">🍎</span><span class="label">macOS</span><span class="sub">Apple computers</span></div>
+    <div class="ic3-tile green anim-pop d2"><span class="emoji">🤖</span><span class="label">Android</span><span class="sub">Many phones & tablets</span></div>
+    <div class="ic3-tile pink anim-pop d3"> <span class="emoji">📱</span><span class="label">iOS / iPadOS</span><span class="sub">iPhone & iPad</span></div>
+    <div class="ic3-tile teal anim-pop d4"> <span class="emoji">🌐</span><span class="label">ChromeOS</span><span class="sub">Chromebooks</span></div>
+    <div class="ic3-tile orange anim-pop d5"><span class="emoji">🎮</span><span class="label">Game consoles</span><span class="sub">They have one too!</span></div>
+  </div>
+  <p class="center fragment t-green" style="margin-top:.4em;"><strong>In this lesson we'll explore Windows 11. 🪟</strong></p>
+</section>
+
+<!-- ============ SECTION: THE DESKTOP ============ -->
+<section data-background-gradient="linear-gradient(160deg,#e6f1ff,#f3faf5)">
+  <div class="ic3-divider">
+    <span class="ic3-tag blue">Part 3</span>
+    <h2>Looking at the Windows 11 Desktop 🖥️</h2>
+    <div data-sparky="md" class="anim-float"></div>
+  </div>
+</section>
+
+<section>
+  <h2>This is the Desktop 🖥️</h2>
+  <p class="small">The first screen you see after signing in. Let's find the important parts!</p>
+  <svg class="ic3-illus full" viewBox="0 0 660 360" style="max-width:760px;margin-top:.2em;">
+    <rect x="0" y="0" width="660" height="360" rx="16" fill="#1565c0"/>
+    <rect x="6" y="6" width="648" height="348" rx="12" fill="url(#wall)"/>
+    <defs>
+      <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#3a7bd5"/><stop offset="1" stop-color="#00d2ff"/>
+      </linearGradient>
+    </defs>
+    <!-- desktop icons -->
+    <g class="anim-float-soft">
+      <rect x="26" y="26" width="44" height="34" rx="6" fill="#ffd23f"/><rect x="26" y="30" width="20" height="8" rx="3" fill="#ffba08"/>
+      <text x="22" y="78" fill="#fff" font-size="13" font-family="Fredoka">My Files</text>
+    </g>
+    <g class="anim-float-soft d2">
+      <rect x="30" y="100" width="36" height="40" rx="6" fill="#e8eef5"/><rect x="36" y="96" width="24" height="6" rx="3" fill="#9fb3c8"/>
+      <text x="20" y="158" fill="#fff" font-size="13" font-family="Fredoka">Recycle Bin</text>
+    </g>
+    <!-- taskbar -->
+    <rect x="6" y="318" width="648" height="36" rx="0" fill="#0f2742" opacity=".82"/>
+    <!-- start button (centered) -->
+    <g class="anim-pulse">
+      <rect x="292" y="326" width="20" height="20" rx="3" fill="#fff"/>
+      <rect x="294" y="328" width="7" height="7" fill="#2c8ef0"/><rect x="303" y="328" width="7" height="7" fill="#2c8ef0"/>
+      <rect x="294" y="337" width="7" height="7" fill="#2c8ef0"/><rect x="303" y="337" width="7" height="7" fill="#2c8ef0"/>
+    </g>
+    <!-- search box -->
+    <rect x="320" y="327" width="90" height="18" rx="9" fill="#ffffff" opacity=".9"/>
+    <circle cx="330" cy="336" r="4" fill="none" stroke="#486581" stroke-width="2"/><line x1="333" y1="339" x2="337" y2="343" stroke="#486581" stroke-width="2"/>
+    <text x="340" y="340" fill="#486581" font-size="10" font-family="Fredoka">Search</text>
+    <!-- app icons -->
+    <rect x="420" y="327" width="18" height="18" rx="4" fill="#2c8ef0"/>
+    <rect x="444" y="327" width="18" height="18" rx="4" fill="#2e9e4f"/>
+    <rect x="468" y="327" width="18" height="18" rx="4" fill="#ff9f1c"/>
+    <!-- clock / system tray -->
+    <text x="600" y="333" fill="#fff" font-size="11" font-family="Fredoka">3:45</text>
+    <text x="596" y="345" fill="#cfe2ff" font-size="9" font-family="Fredoka">Jun 28</text>
+  </svg>
+</section>
+
+<section>
+  <h2>The parts of the desktop 🔍</h2>
+  <ul class="clean big">
+    <li class="fragment"><span class="ic3-step">1</span><strong>Desktop:</strong> the whole background — like the top of your real desk.</li>
+    <li class="fragment"><span class="ic3-step">2</span><strong>Icons:</strong> little pictures you double-click to open files or apps. 🗂️</li>
+    <li class="fragment"><span class="ic3-step">3</span><strong>Taskbar:</strong> the bar along the bottom.</li>
+    <li class="fragment"><span class="ic3-step">4</span><strong>Start button:</strong> the windows logo ⊞ — opens all your apps & power options.</li>
+    <li class="fragment"><span class="ic3-step">5</span><strong>Search box:</strong> type to find anything fast. 🔎</li>
+    <li class="fragment"><span class="ic3-step">6</span><strong>System tray & clock:</strong> shows time, wifi, sound and battery. 🔋</li>
+  </ul>
+</section>
+
+<section>
+  <h2>The Start menu ⊞</h2>
+  <div class="ic3-cols">
+    <div>
+      <p>Click the <strong>Start button</strong> to open the <em>Start menu</em>. From here you can:</p>
+      <ul class="big">
+        <li class="fragment">📌 Open <strong>pinned apps</strong></li>
+        <li class="fragment">🔎 <strong>Search</strong> for apps and files</li>
+        <li class="fragment">⏻ <strong>Power</strong> — Sleep, Restart, or Shut down</li>
+      </ul>
+      <div class="ic3-callout warn fragment">
+        <span class="ico">⚠️</span>
+        <div class="body"><b>Always shut down properly!</b>Use Start ▸ Power ▸ Shut down. Don't just pull the plug.</div>
+      </div>
+    </div>
+    <div class="center">
+      <div class="win" style="max-width:260px;margin:auto;">
+        <div class="content">
+          <div style="font-weight:700;color:#243b53;">⊞ Start</div>
+          <div class="ribbon" style="margin:6px 0;font-size:.8em;">
+            <span class="tab active">📧</span><span class="tab">🌐</span><span class="tab">🎵</span><span class="tab">📝</span>
+          </div>
+          <div style="background:#eef3f8;border-radius:8px;padding:4px;text-align:center;">🔎 Search</div>
+          <div style="text-align:right;margin-top:8px;">⏻ Power</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- YOUR TURN -->
+<section data-background-gradient="linear-gradient(160deg,#fff6e9,#fff)">
+  <div class="ic3-yourturn anim-pop">
+    <h3>🙌 Your Turn!</h3>
+    <div class="steps">
+      <p>1️⃣ Point to the <strong>Start button</strong> and click it.</p>
+      <p>2️⃣ Find the <strong>clock</strong> in the corner — what time is it?</p>
+      <p>3️⃣ Type your favorite animal in the <strong>Search box</strong>. 🐶</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION: WINDOWS ============ -->
+<section>
+  <span class="ic3-tag purple">Part 4</span>
+  <h2>Working with Windows 🪟</h2>
+  <p class="small">A <strong>window</strong> is a box on screen that holds an app or file. You can have many open at once!</p>
+  <div class="ic3-cols">
+    <div class="center">
+      <div class="win" style="max-width:330px;margin:auto;">
+        <div class="titlebar">
+          <span style="flex:1;">📁 My Pictures</span>
+          <span style="font-size:1.4em;color:#486581;">—</span>
+          <span style="font-size:1.1em;color:#486581;">☐</span>
+          <span class="dot r" style="margin-left:4px;">&nbsp;</span>
+        </div>
+        <div class="content">🖼️ 🖼️ 🖼️ <br>🖼️ 🖼️ 🖼️</div>
+      </div>
+    </div>
+    <div>
+      <ul class="big">
+        <li class="fragment"><span class="keycap">—</span> <strong>Minimize:</strong> hides the window on the taskbar.</li>
+        <li class="fragment"><span class="keycap">☐</span> <strong>Maximize:</strong> makes it fill the whole screen.</li>
+        <li class="fragment"><span class="keycap" style="color:#ef476f;">✕</span> <strong>Close:</strong> the red X shuts the window.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="center fragment t-purple small"><strong>Tip:</strong> Drag a window to the edge to <em>snap</em> it neatly to one side! ↔️</p>
+</section>
+
+<!-- ============ SECTION: SETTINGS ============ -->
+<section data-background-gradient="linear-gradient(160deg,#f6f1ff,#f3faf5)">
+  <div class="ic3-divider">
+    <span class="ic3-tag pink">Part 5</span>
+    <h2>The Settings App ⚙️</h2>
+    <p class="small t-muted">The control center of your computer</p>
+    <div data-sparky="md" class="anim-float"></div>
+  </div>
+</section>
+
+<section>
+  <h2>Settings = the control center ⚙️</h2>
+  <div class="ic3-cols">
+    <div>
+      <p>The <strong>Settings app</strong> is where you change how your computer looks and works. (Older computers called this the <em>Control Panel</em>.)</p>
+      <p class="fragment small">Open it from <strong>Start ▸ Settings ⚙️</strong>.</p>
+      <div class="ic3-callout key fragment">
+        <span class="ico">🔑</span>
+        <div class="body"><b>Settings</b>The place to control your screen, sound, internet, accounts and more.</div>
+      </div>
+    </div>
+    <div>
+      <div class="ic3-grid cols-2" style="gap:12px;">
+        <div class="ic3-tile blue anim-pop"><span class="emoji">🖥️</span><span class="label small">System</span></div>
+        <div class="ic3-tile pink anim-pop d1"><span class="emoji">🎨</span><span class="label small">Personalization</span></div>
+        <div class="ic3-tile green anim-pop d2"><span class="emoji">📶</span><span class="label small">Network</span></div>
+        <div class="ic3-tile orange anim-pop d3"><span class="emoji">🔊</span><span class="label small">Sound</span></div>
+        <div class="ic3-tile purple anim-pop d4"><span class="emoji">👤</span><span class="label small">Accounts</span></div>
+        <div class="ic3-tile teal anim-pop d5"><span class="emoji">🔋</span><span class="label small">Power</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION: CUSTOMIZE ============ -->
+<section>
+  <span class="ic3-tag teal">Part 6</span>
+  <h2>Make it YOURS! 🎨</h2>
+  <p class="small">In <strong>Settings ▸ Personalization</strong> you can decorate your computer.</p>
+  <div class="ic3-grid cols-2" style="margin-top:.3em;">
+    <div class="ic3-tile pink anim-pop"><span class="emoji">🖼️</span><span class="label">Wallpaper</span><span class="sub">The background picture</span></div>
+    <div class="ic3-tile purple anim-pop d1"><span class="emoji">🌗</span><span class="label">Light or Dark mode</span><span class="sub">Easy on the eyes</span></div>
+    <div class="ic3-tile blue anim-pop d2"><span class="emoji">🎨</span><span class="label">Theme & colors</span><span class="sub">Pick your favorites</span></div>
+    <div class="ic3-tile orange anim-pop d3"><span class="emoji">🔒</span><span class="label">Lock screen</span><span class="sub">Shown before sign-in</span></div>
+  </div>
+  <div class="ic3-callout fun fragment" style="margin-top:.4em;">
+    <span class="ico">🌈</span>
+    <div class="body"><b>Make it fun — but be kind!</b>On a shared school computer, ask before changing other people's settings.</div>
+  </div>
+</section>
+
+<!-- YOUR TURN 2 -->
+<section data-background-gradient="linear-gradient(160deg,#fff6e9,#fff)">
+  <div class="ic3-yourturn anim-pop">
+    <h3>🙌 Your Turn!</h3>
+    <div class="steps">
+      <p>1️⃣ Open <strong>Settings ⚙️</strong> from the Start menu.</p>
+      <p>2️⃣ Go to <strong>Personalization</strong> and change the <strong>wallpaper</strong>. 🖼️</p>
+      <p>3️⃣ Try switching between <strong>Light</strong> and <strong>Dark</strong> mode. 🌗</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RECAP ============ -->
+<section data-background-gradient="linear-gradient(160deg,#eafff2,#e6f1ff)">
+  <h2 class="center">Let's Recap! 🌟</h2>
+  <div class="ic3-grid cols-2" style="margin-top:.2em;">
+    <div class="ic3-callout tip anim-pop"><span class="ico">🧠</span><div class="body"><b>OS = the boss</b>It runs programs, manages files, talks to devices and keeps you safe.</div></div>
+    <div class="ic3-callout key anim-pop d1"><span class="ico">🪟</span><div class="body"><b>Windows 11 desktop</b>Desktop, icons, taskbar, Start button, search & clock.</div></div>
+    <div class="ic3-callout fun anim-pop d2"><span class="ico">🔲</span><div class="body"><b>Windows controls</b>Minimize —, Maximize ☐, Close ✕.</div></div>
+    <div class="ic3-callout warn anim-pop d3"><span class="ico">⚙️</span><div class="body"><b>Settings app</b>Control how your computer looks & works — wallpaper, dark mode and more.</div></div>
+  </div>
+  <p class="center fragment t-green" style="margin-top:.4em;"><strong>Now let's test your brain power! 🧠⚡</strong></p>
+</section>
+
+<!-- ============ QUIZ ============ -->
+<section data-background-gradient="linear-gradient(160deg,#f6f1ff,#e6f1ff)">
+  <div class="ic3-divider">
+    <span class="ic3-tag purple">Quiz Time!</span>
+    <h2>Show what you know 🏆</h2>
+    <div data-sparky="md" class="anim-wiggle"></div>
+    <p class="small t-muted">Click the answer you think is correct.</p>
+  </div>
+</section>
+
+<section class="quiz-q" data-explain="The OS is the main program that runs everything.">
+  <span class="quiz-qnum">Question 1 of 8</span>
+  <h2>What is an operating system?</h2>
+  <div class="q-options">
+    <button class="q-option">A type of computer game</button>
+    <button class="q-option" data-correct>The main program that runs the computer</button>
+    <button class="q-option">A website on the internet</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q">
+  <span class="quiz-qnum">Question 2 of 8</span>
+  <h2>Which one of these is an operating system?</h2>
+  <div class="q-options">
+    <button class="q-option" data-correct>Windows</button>
+    <button class="q-option">Microsoft Word</button>
+    <button class="q-option">Google</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q" data-explain="Booting up = loading the OS.">
+  <span class="quiz-qnum">Question 3 of 8</span>
+  <h2>When a computer turns on and loads the OS, we call it…</h2>
+  <div class="q-options">
+    <button class="q-option">Shutting down</button>
+    <button class="q-option" data-correct>Booting up</button>
+    <button class="q-option">Saving</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q">
+  <span class="quiz-qnum">Question 4 of 8</span>
+  <h2>What is the bar along the bottom of the screen called?</h2>
+  <div class="q-options">
+    <button class="q-option">The wallpaper</button>
+    <button class="q-option">The icon</button>
+    <button class="q-option" data-correct>The taskbar</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q">
+  <span class="quiz-qnum">Question 5 of 8</span>
+  <h2>What do you click to open your apps and search?</h2>
+  <div class="q-options">
+    <button class="q-option" data-correct>The Start button ⊞</button>
+    <button class="q-option">The Recycle Bin</button>
+    <button class="q-option">The clock</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q" data-explain="The red ✕ closes a window.">
+  <span class="quiz-qnum">Question 6 of 8</span>
+  <h2>Which button closes a window?</h2>
+  <div class="q-options">
+    <button class="q-option">The — (minimize) button</button>
+    <button class="q-option">The ☐ (maximize) button</button>
+    <button class="q-option" data-correct>The ✕ (red close) button</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q">
+  <span class="quiz-qnum">Question 7 of 8</span>
+  <h2>Where do you change your wallpaper and dark mode?</h2>
+  <div class="q-options">
+    <button class="q-option">In a web browser</button>
+    <button class="q-option" data-correct>In the Settings app ⚙️</button>
+    <button class="q-option">In the Recycle Bin</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q" data-explain="The OS does all of these jobs!">
+  <span class="quiz-qnum">Question 8 of 8</span>
+  <h2>What does the operating system help you do?</h2>
+  <div class="q-options">
+    <button class="q-option">Only play music</button>
+    <button class="q-option">Only print pictures</button>
+    <button class="q-option" data-correct>Run programs, manage files AND use devices</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<!-- ============ RESULT ============ -->
+<section class="quiz-result" data-background-gradient="linear-gradient(160deg,#eafff2,#fff6e9)">
+  <div data-sparky="md" class="anim-bob"></div>
+  <h2>Quiz Complete! 🎉</h2>
+  <div class="big-score"><span data-score>0</span>/<span data-total>8</span></div>
+  <div class="stars">⭐⭐⭐⭐⭐</div>
+  <p class="msg">Great job!</p>
+</section>
+
+<!-- ============ CLOSING ============ -->
+<section data-background-gradient="linear-gradient(160deg,#e6f1ff,#eafff2)">
+  <div class="ic3-title">
+    <div data-sparky="lg" class="anim-bob"></div>
+    <h2>You finished Lesson 1! 🏆</h2>
+    <p class="subtitle">You now know how the operating system runs your computer.</p>
+    <p style="margin-top:.6em;"><a class="ic3-btn" href="../index.html">🏠 Back to Course Home</a>
+       <a class="ic3-btn blue" href="lesson-02-files-and-folders.html">Next: Files & Folders →</a></p>
+  </div>
+</section>
+
+</div></div>
+<script src="../assets/vendor/reveal/reveal.js"></script>
+<script src="../assets/ic3-quiz.js"></script>
+<script src="../assets/ic3-deck.js"></script>
+</body>
+</html>

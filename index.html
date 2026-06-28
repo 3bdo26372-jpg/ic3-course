@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IC3 Spark — Digital Literacy for Kids</title>
+<link href="assets/vendor/fonts/fredoka.css" rel="stylesheet">
+<link rel="stylesheet" href="assets/ic3-theme.css">
+<link rel="stylesheet" href="assets/ic3-graphics.css">
+<style>
+  body {
+    margin: 0;
+    font-family: 'Fredoka', system-ui, sans-serif;
+    color: var(--ic3-ink);
+    background:
+      radial-gradient(1200px 600px at 10% -10%, #e7f7ec 0%, rgba(231,247,236,0) 60%),
+      radial-gradient(1100px 700px at 100% 0%, #e6f1ff 0%, rgba(230,241,255,0) 55%),
+      linear-gradient(160deg, #fbfffc 0%, #eef7ff 100%);
+    min-height: 100vh;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 22px 60px; }
+
+  /* Hero */
+  .hero {
+    display: flex; align-items: center; gap: 26px;
+    background: #fff; border-radius: 30px; padding: 26px 34px;
+    box-shadow: var(--ic3-shadow); border: 3px solid #eaf4ee;
+    position: relative; overflow: hidden;
+  }
+  .hero .sparky { flex: 0 0 auto; width: 150px; }
+  .hero-text { flex: 1; }
+  .hero .course { color: var(--ic3-green-dk); font-weight: 700; letter-spacing: 2px; font-size: .85rem; }
+  .hero h1 { font-size: 2.6rem; margin: .12em 0 .1em; line-height: 1.05; }
+  .hero p { font-size: 1.05rem; color: var(--ic3-ink-soft); margin: .2em 0; max-width: 40ch; }
+  .badges { margin-top: .5em; display: flex; gap: 10px; flex-wrap: wrap; }
+  .badge { background: #eafff2; border: 2px solid var(--ic3-green-lt); color: var(--ic3-green-dk);
+           font-weight: 600; font-size: .8rem; padding: .3em .8em; border-radius: 999px; }
+  .badge.b { background:#eef4ff; border-color:#bcd6ff; color: var(--ic3-blue-dk); }
+  .badge.o { background:#fff8ee; border-color:#ffe1b0; color:#c9760a; }
+
+  .section-title { text-align: center; margin: 40px 0 6px; font-size: 1.9rem; }
+  .section-sub { text-align: center; color: var(--ic3-ink-soft); margin: 0 0 22px; }
+
+  /* Lesson grid */
+  .lessons { display: grid; gap: 22px; grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 900px) { .lessons { grid-template-columns: repeat(2, 1fr); } .hero { flex-direction: column; text-align:center;} .hero p{margin-inline:auto;} }
+  @media (max-width: 600px) { .lessons { grid-template-columns: 1fr; } }
+
+  .lesson-card {
+    display: flex; flex-direction: column;
+    background: #fff; border-radius: 22px; padding: 20px;
+    box-shadow: var(--ic3-shadow-sm); border: 3px solid #eef3f8;
+    text-decoration: none; color: inherit;
+    transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+    position: relative; overflow: hidden;
+  }
+  .lesson-card:hover { transform: translateY(-6px); box-shadow: var(--ic3-shadow); border-color: var(--ic3-green-lt); }
+  .lesson-card .num {
+    position: absolute; top: 14px; right: 16px;
+    font-weight: 700; font-size: 1rem; color: #fff;
+    background: var(--ic3-green); width: 2em; height: 2em; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .lesson-card .emoji { font-size: 2.6rem; line-height: 1; }
+  .lesson-card h3 { font-size: 1.15rem; margin: .5em 0 .2em; }
+  .lesson-card p { font-size: .86rem; color: var(--ic3-ink-soft); margin: 0 0 .9em; flex: 1; }
+  .lesson-card .go {
+    align-self: flex-start;
+    background: var(--ic3-green); color: #fff; font-weight: 700; font-size: .82rem;
+    padding: .42em 1em; border-radius: 999px;
+  }
+  .lesson-card:hover .go { background: var(--ic3-green-dk); }
+
+  /* color accents per card */
+  .c1 .num,.c1 .go{background:#2c8ef0}.c1:hover{border-color:#bcdcff}
+  .c2 .num,.c2 .go{background:#2e9e4f}.c2:hover{border-color:#8ce0a4}
+  .c3 .num,.c3 .go{background:#ff9f1c}.c3:hover{border-color:#ffe1b0}
+  .c4 .num,.c4 .go{background:#7c5cff}.c4:hover{border-color:#d8ccff}
+  .c5 .num,.c5 .go{background:#06b6d4}.c5:hover{border-color:#b6ecf5}
+  .c6 .num,.c6 .go{background:#ff70a6}.c6:hover{border-color:#ffc8dd}
+  .c7 .num,.c7 .go{background:#ef476f}.c7:hover{border-color:#ffb3c7}
+  .c8 .num,.c8 .go{background:#2c8ef0}.c8:hover{border-color:#bcdcff}
+  .c9 .num,.c9 .go{background:#2e9e4f}.c9:hover{border-color:#8ce0a4}
+  .c10 .num,.c10 .go{background:#ff9f1c}.c10:hover{border-color:#ffe1b0}
+  .c11 .num,.c11 .go{background:#7c5cff}.c11:hover{border-color:#d8ccff}
+
+  .howto { margin-top: 40px; background:#fff; border-radius: 24px; padding: 22px 28px;
+           box-shadow: var(--ic3-shadow-sm); border: 3px solid #eaf4ee; }
+  .howto h3 { margin-top: 0; }
+  .howto ul { color: var(--ic3-ink-soft); font-size: .92rem; line-height: 1.7; }
+  .howto kbd { background:#fff;border:2px solid #cfd9e4;border-bottom-width:4px;border-radius:8px;
+               padding:.02em .45em;font-weight:700;font-size:.85em;color:var(--ic3-ink); }
+
+  footer { text-align: center; color: var(--ic3-ink-soft); font-size: .85rem; margin-top: 36px; }
+  .float-deco { position: fixed; pointer-events:none; z-index:-1; opacity:.5; }
+</style>
+</head>
+<body>
+
+<span class="float-deco anim-float" style="top:12%;left:5%;font-size:2.4rem;">💻</span>
+<span class="float-deco anim-float-soft" style="top:22%;right:6%;font-size:2.2rem;">🌐</span>
+<span class="float-deco anim-bob" style="bottom:14%;left:8%;font-size:2.2rem;">📊</span>
+<span class="float-deco anim-float" style="bottom:20%;right:9%;font-size:2.2rem;">📽️</span>
+
+<div class="wrap">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="sparky lg" id="sparky-hero"></div>
+    <div class="hero-text">
+      <div class="course">⚡ IC3 SPARK · DIGITAL LITERACY</div>
+      <h1>Welcome, Digital Explorer! 🚀</h1>
+      <p>A fun journey from your very first click all the way to making your own slide shows. Pick a lesson and let's spark some learning!</p>
+      <div class="badges">
+        <span class="badge">👧 For beginners</span>
+        <span class="badge b">📚 11 lessons</span>
+        <span class="badge o">🏆 Quiz in every lesson</span>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="section-title">Choose Your Lesson 🗺️</h2>
+  <p class="section-sub">Each lesson is a fun slide show with games and a quiz at the end!</p>
+
+  <!-- LESSON CARDS -->
+  <div class="lessons">
+    <a class="lesson-card c1 anim-pop" href="lessons/lesson-01-operating-systems.html">
+      <span class="num">1</span><span class="emoji">🖥️</span>
+      <h3>Operating Systems Basics</h3>
+      <p>Meet the boss of the computer — the desktop, Start menu and Settings.</p>
+      <span class="go">Start →</span>
+    </a>
+    <a class="lesson-card c2 anim-pop d1" href="lessons/lesson-02-files-and-folders.html">
+      <span class="num">2</span><span class="emoji">🗂️</span>
+      <h3>Managing Files &amp; Folders</h3>
+      <p>Organize your stuff: files, folders, copy, move and the Recycle Bin.</p>
+      <span class="go">Start →</span>
+    </a>
+    <a class="lesson-card c3 anim-pop d2" href="lessons/lesson-03-computer-hardware.html">
+      <span class="num">3</span><span class="emoji">⌨️</span>
+      <h3>Computer Hardware</h3>
+      <p>The parts you can touch — inside the computer and input/output devices.</p>
+      <span class="go">Start →</span>
+    </a>
+    <a class="lesson-card c4 anim-pop d3" href="lessons/lesson-04-computer-software.html">
+      <span class="num">4</span><span class="emoji">🧩</span>
+      <h3>Computer Software</h3>
+      <p>The invisible instructions — system software, apps and programs.</p>
+      <span class="go">Start →</span>
+    </a>
+    <a class="lesson-card c5 anim-pop" href="lessons/lesson-05-world-wide-web.html">
+      <span class="num">5</span><span class="emoji">🌐</span>
+      <h3>Surfing the Web</h3>
+      <p>The Internet, browsers, URLs and how to find your way around web pages.</p>
+      <span class="go">Start →</span>
+    </a>
+    <a class="lesson-card c6 anim-pop d1" href="lessons/lesson-06-digital-communication.html">
+      <span class="num">6</span><span class="emoji">💬</span>
+      <h3>Digital Communication</h3>
+      <p>Chats, video calls, email and attachments — done safely and kindly.</p>
+      <span class="go">Start →</span>
+    </a>
+    <a class="lesson-card c7 anim-pop d2" href="lessons/lesson-07-research-and-citizenship.html">
+      <span class="num">7</span><span class="emoji">🔎</span>
+      <h3>Research &amp; Citizenship</h3>
+      <p>Search smart, check if it's true, and be a great digital citizen.</p>
+      <span class="go">Start →</span>
+    </a>
+    <a class="lesson-card c8 anim-pop d3" href="lessons/lesson-08-office-common-features.html">
+      <span class="num">8</span><span class="emoji">🧰</span>
+      <h3>Office Common Features</h3>
+      <p>The Ribbon, saving, the cloud and tools shared by all Office apps.</p>
+      <span class="go">Start →</span>
+    </a>
+    <a class="lesson-card c9 anim-pop" href="lessons/lesson-09-word-processing.html">
+      <span class="num">9</span><span class="emoji">📝</span>
+      <h3>Word Processing</h3>
+      <p>Type, edit, format text, add tables and print letters &amp; reports.</p>
+      <span class="go">Start →</span>
+    </a>
+    <a class="lesson-card c10 anim-pop d1" href="lessons/lesson-10-spreadsheets.html">
+      <span class="num">10</span><span class="emoji">📊</span>
+      <h3>Spreadsheets</h3>
+      <p>Magic grids: cells, formulas, functions and colorful charts.</p>
+      <span class="go">Start →</span>
+    </a>
+    <a class="lesson-card c11 anim-pop d2" href="lessons/lesson-11-presentations.html">
+      <span class="num">11</span><span class="emoji">📽️</span>
+      <h3>Presentations</h3>
+      <p>Build slide shows with objects, animations and a live presentation.</p>
+      <span class="go">Start →</span>
+    </a>
+  </div>
+
+  <!-- HOW TO -->
+  <div class="howto">
+    <h3>🧭 How to use these lessons</h3>
+    <ul>
+      <li>Click a lesson card to open its slide show in your browser.</li>
+      <li>Move forward with the <kbd>→</kbd> arrow or <kbd>Space</kbd>, and back with <kbd>←</kbd>.</li>
+      <li>Press <kbd>F</kbd> for full screen, and <kbd>Esc</kbd> to see all slides at once.</li>
+      <li>Watch for the <strong>🙌 Your Turn</strong> slides — try them on a real computer!</li>
+      <li>Finish each lesson with the <strong>🏆 quiz</strong> — click an answer to see if you're right.</li>
+    </ul>
+    <p style="font-size:.82rem;color:var(--ic3-ink-soft);margin-bottom:0;">💡 Tip: an internet connection is needed the first time, so the slide shows can load.</p>
+  </div>
+
+  <footer>
+    ⚡ IC3 Spark · Digital Literacy course · Built for curious kids · Based on the IC3 Spark courseware outline.
+  </footer>
+</div>
+
+<script>
+/* Inline Sparky mascot for the hero (no Reveal needed here) */
+var SPARKY = '<svg viewBox="0 0 200 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sparky the robot">'
++'<defs><linearGradient id="spkBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fb968"/><stop offset="1" stop-color="#1f7a3c"/></linearGradient>'
++'<linearGradient id="spkHead" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fd189"/><stop offset="1" stop-color="#2e9e4f"/></linearGradient></defs>'
++'<line x1="100" y1="34" x2="100" y2="14" stroke="#1f7a3c" stroke-width="6" stroke-linecap="round"/>'
++'<path class="bolt" d="M100 0 l-11 16 h8 l-6 14 18 -18 h-8 z" fill="#ffd23f" stroke="#e6a700" stroke-width="2" stroke-linejoin="round"/>'
++'<rect x="44" y="34" width="112" height="92" rx="26" fill="url(#spkHead)" stroke="#1f7a3c" stroke-width="4"/>'
++'<circle class="ear" cx="40" cy="80" r="10" fill="#ffd23f"/><circle class="ear" cx="160" cy="80" r="10" fill="#ffd23f"/>'
++'<rect x="58" y="50" width="84" height="58" rx="16" fill="#eafff2"/>'
++'<circle class="eye" cx="84" cy="78" r="11" fill="#243b53"/><circle cx="87" cy="74" r="3.5" fill="#fff"/>'
++'<circle class="eye" cx="116" cy="78" r="11" fill="#243b53"/><circle cx="119" cy="74" r="3.5" fill="#fff"/>'
++'<circle cx="68" cy="96" r="6" fill="#ff9bbd" opacity=".8"/><circle cx="132" cy="96" r="6" fill="#ff9bbd" opacity=".8"/>'
++'<path d="M86 97 q14 12 28 0" fill="none" stroke="#243b53" stroke-width="4" stroke-linecap="round"/>'
++'<rect x="92" y="124" width="16" height="12" fill="#1f7a3c"/>'
++'<rect x="54" y="134" width="92" height="74" rx="22" fill="url(#spkBody)" stroke="#1f7a3c" stroke-width="4"/>'
++'<path class="bolt" d="M104 146 l-14 22 h10 l-6 18 22 -26 h-10 z" fill="#ffd23f" stroke="#e6a700" stroke-width="2" stroke-linejoin="round"/>'
++'<rect x="34" y="146" width="18" height="40" rx="9" fill="#2e9e4f" stroke="#1f7a3c" stroke-width="3"/>'
++'<rect x="148" y="146" width="18" height="40" rx="9" fill="#2e9e4f" stroke="#1f7a3c" stroke-width="3"/>'
++'<rect x="66" y="206" width="26" height="16" rx="8" fill="#1f7a3c"/><rect x="108" y="206" width="26" height="16" rx="8" fill="#1f7a3c"/>'
++'</svg>';
+document.getElementById('sparky-hero').innerHTML = SPARKY;
+</script>
+</body>
+</html>

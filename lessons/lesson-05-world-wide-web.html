@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 5 — Surfing the World Wide Web | IC3 Spark</title>
+<link href="../assets/vendor/fonts/fredoka.css" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/reveal/reveal.css">
+<link rel="stylesheet" href="../assets/ic3-theme.css">
+<link rel="stylesheet" href="../assets/ic3-graphics.css">
+</head>
+<body>
+<div class="reveal"><div class="slides">
+
+<!-- TITLE -->
+<section data-background-gradient="linear-gradient(160deg,#eafff2,#e6f1ff)">
+  <div class="ic3-title">
+    <span class="course">⚡ IC3 SPARK · DIGITAL LITERACY</span>
+    <div data-sparky="lg" class="anim-bob" style="margin:.2em auto;"></div>
+    <span class="ic3-tag">Lesson 5</span>
+    <h1>Surfing the World Wide Web</h1>
+    <p class="subtitle">Let's explore the internet together! 🌐🏄</p>
+  </div>
+</section>
+
+<!-- AGENDA -->
+<section>
+  <span class="ic3-tag blue">Today's Adventure</span>
+  <h2>What we'll learn today 🗺️</h2>
+  <div class="ic3-grid cols-3">
+    <div class="ic3-tile green anim-pop"><span class="emoji">🌐</span><span class="label">What is the Internet?</span></div>
+    <div class="ic3-tile blue anim-pop d1"><span class="emoji">📫</span><span class="label">How computers find each other</span></div>
+    <div class="ic3-tile orange anim-pop d2"><span class="emoji">🕸️</span><span class="label">The World Wide Web</span></div>
+    <div class="ic3-tile purple anim-pop d3"><span class="emoji">🧭</span><span class="label">Meet the browser</span></div>
+    <div class="ic3-tile pink anim-pop d4"><span class="emoji">🔙</span><span class="label">Navigation tools</span></div>
+    <div class="ic3-tile teal anim-pop d5"><span class="emoji">📄</span><span class="label">Parts of a web page</span></div>
+  </div>
+</section>
+
+<!-- PART 1: INTERNET -->
+<section data-background-gradient="linear-gradient(160deg,#eafff2,#f3faf5)">
+  <div class="ic3-divider">
+    <span class="ic3-tag">Part 1</span>
+    <h2>What Is the Internet? 🌐</h2>
+    <div data-sparky="md" class="anim-float"></div>
+  </div>
+</section>
+
+<section>
+  <h2>A giant network of computers 🌍</h2>
+  <div class="ic3-cols">
+    <div>
+      <p>The <strong>Internet</strong> is millions of computers all over the world, connected together so they can share information.</p>
+      <div class="ic3-callout key fragment"><span class="ico">🔑</span><div class="body"><b>Internet</b>A worldwide network that links computers so they can talk to each other.</div></div>
+    </div>
+    <div class="center">
+      <svg viewBox="0 0 240 200" style="max-width:280px;" class="ic3-illus">
+        <circle cx="120" cy="100" r="34" fill="#2c8ef0"/>
+        <text x="120" y="105" text-anchor="middle" fill="#fff" font-size="22">🌍</text>
+        <g stroke="#8ce0a4" stroke-width="3">
+          <line x1="120" y1="100" x2="40" y2="40"/><line x1="120" y1="100" x2="200" y2="40"/>
+          <line x1="120" y1="100" x2="30" y2="150"/><line x1="120" y1="100" x2="210" y2="150"/>
+          <line x1="120" y1="100" x2="120" y2="180"/>
+        </g>
+        <text x="40" y="40" text-anchor="middle" font-size="20" class="anim-float-soft">💻</text>
+        <text x="200" y="40" text-anchor="middle" font-size="20" class="anim-float-soft d1">📱</text>
+        <text x="30" y="158" text-anchor="middle" font-size="20" class="anim-float-soft d2">🖥️</text>
+        <text x="210" y="158" text-anchor="middle" font-size="20" class="anim-float-soft d3">⌚</text>
+        <text x="120" y="195" text-anchor="middle" font-size="20" class="anim-float-soft d4">🎮</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>How do you connect? 📶</h2>
+  <div class="ic3-grid cols-3">
+    <div class="ic3-tile blue anim-pop"><span class="emoji">📶</span><span class="label">Wi-Fi</span><span class="sub">Wireless, at home or school</span></div>
+    <div class="ic3-tile green anim-pop d1"><span class="emoji">🔌</span><span class="label">Cable</span><span class="sub">A wire plugged in</span></div>
+    <div class="ic3-tile orange anim-pop d2"><span class="emoji">📡</span><span class="label">Mobile data</span><span class="sub">On phones, anywhere</span></div>
+  </div>
+  <div class="ic3-callout tip fragment"><span class="ico">🏢</span><div class="body"><b>ISP</b>An <em>Internet Service Provider</em> is a company that brings the internet to your home.</div></div>
+</section>
+
+<!-- PART 2: FINDING COMPUTERS -->
+<section>
+  <span class="ic3-tag orange">Part 2</span>
+  <h2>How computers find each other 📫</h2>
+  <div class="ic3-cols">
+    <div class="ic3-callout key anim-pop"><span class="ico">🏠</span><div class="body"><b>IP address</b>Every device has a number address — like a house address for the internet.</div></div>
+    <div class="ic3-callout tip anim-pop d2"><span class="ico">📖</span><div class="body"><b>DNS</b>A giant phone book that turns easy names (like google.com) into those number addresses.</div></div>
+  </div>
+  <p class="center fragment small t-muted">You type a name… DNS finds the number… your message arrives! ✉️</p>
+</section>
+
+<section>
+  <h2>The address of a web page: the URL 🔗</h2>
+  <p class="center" style="font-size:1.0em;margin:.3em 0;background:#eef4ff;border-radius:12px;padding:.4em;">
+    <span class="t-green"><strong>https://</strong></span><span class="t-blue"><strong>www.nasa.gov</strong></span><span class="t-orange"><strong>/kids</strong></span>
+  </p>
+  <ul class="clean big">
+    <li class="fragment"><span class="ic3-step">1</span><span class="t-green"><strong>https://</strong></span> — the way to connect (the "s" means <em>secure</em> 🔒).</li>
+    <li class="fragment"><span class="ic3-step">2</span><span class="t-blue"><strong>www.nasa.gov</strong></span> — the website's name (the <em>domain</em>).</li>
+    <li class="fragment"><span class="ic3-step">3</span><span class="t-orange"><strong>/kids</strong></span> — the exact page on that site.</li>
+  </ul>
+  <p class="center fragment smaller t-muted">URL = "Uniform Resource Locator" — just a fancy name for a web address.</p>
+</section>
+
+<!-- PART 3: WWW -->
+<section data-background-gradient="linear-gradient(160deg,#e6f1ff,#f3faf5)">
+  <div class="ic3-divider">
+    <span class="ic3-tag blue">Part 3</span>
+    <h2>The World Wide Web 🕸️</h2>
+    <div data-sparky="md" class="anim-float"></div>
+  </div>
+</section>
+
+<section>
+  <h2>The Web lives ON the Internet 🕸️</h2>
+  <div class="ic3-cols">
+    <div class="ic3-callout key anim-pop"><span class="ico">🌐</span><div class="body"><b>Internet</b>The roads — the connections between computers.</div></div>
+    <div class="ic3-callout tip anim-pop d2"><span class="ico">📄</span><div class="body"><b>World Wide Web</b>The websites and pages you visit, riding on those roads.</div></div>
+  </div>
+  <p class="center fragment small">Web pages are linked together with <span class="ic3-term">hyperlinks</span> — click one and jump to another page! 🔗</p>
+  <div class="ic3-callout fun fragment"><span class="ico">💡</span><div class="body"><b>So…</b>Email and online games also use the Internet — but they're not part of the Web. The Web is just the pages!</div></div>
+</section>
+
+<!-- PART 4: BROWSER -->
+<section>
+  <span class="ic3-tag purple">Part 4</span>
+  <h2>Meet the Browser! 🧭</h2>
+  <p class="small">A <strong>web browser</strong> is the app you use to look at websites.</p>
+  <div class="ic3-grid cols-4">
+    <div class="ic3-tile blue anim-pop"><span class="emoji">🌐</span><span class="label">Edge</span></div>
+    <div class="ic3-tile green anim-pop d1"><span class="emoji">🟢</span><span class="label">Chrome</span></div>
+    <div class="ic3-tile orange anim-pop d2"><span class="emoji">🦊</span><span class="label">Firefox</span></div>
+    <div class="ic3-tile pink anim-pop d3"><span class="emoji">🧭</span><span class="label">Safari</span></div>
+  </div>
+  <p class="center fragment small t-muted">They all do the same job — show you the Web!</p>
+</section>
+
+<section>
+  <h2>Look at a browser window 🔍</h2>
+  <div class="win" style="max-width:760px;margin:.2em auto;">
+    <div class="titlebar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+      <span style="margin-left:8px;background:#fff;border-radius:6px;padding:1px 8px;">🌟 NASA Kids</span>
+      <span style="background:#eef4fb;border-radius:6px;padding:1px 8px;">＋</span></div>
+    <div style="display:flex;align-items:center;gap:8px;padding:8px 12px;background:#f7f9fc;font-size:.62em;border-bottom:1px solid #e3ecf4;">
+      <span>⬅️</span><span>➡️</span><span>🔄</span><span>🏠</span>
+      <span style="flex:1;background:#fff;border:1px solid #d9e6f2;border-radius:14px;padding:3px 10px;">🔒 https://www.nasa.gov/kids</span>
+      <span>⭐</span>
+    </div>
+    <div class="content" style="font-size:.7em;">🚀 Welcome to NASA Kids! Explore planets, stars and rockets…</div>
+  </div>
+  <p class="center smaller t-muted fragment">Tabs • Back/Forward • Refresh • Home • Address bar • Bookmark ⭐</p>
+</section>
+
+<!-- PART 5: NAV TOOLS -->
+<section data-background-gradient="linear-gradient(160deg,#fff6e9,#f3faf5)">
+  <div class="ic3-divider">
+    <span class="ic3-tag pink">Part 5</span>
+    <h2>Browser Navigation Tools 🔙</h2>
+    <div data-sparky="md" class="anim-float"></div>
+  </div>
+</section>
+
+<section>
+  <h2>Your steering wheel 🛞</h2>
+  <ul class="clean big">
+    <li class="fragment"><span class="ic3-step">⬅️</span><strong>Back:</strong> go to the page you were just on.</li>
+    <li class="fragment"><span class="ic3-step">➡️</span><strong>Forward:</strong> go ahead again.</li>
+    <li class="fragment"><span class="ic3-step">🔄</span><strong>Refresh:</strong> load the page again (handy if it's stuck).</li>
+    <li class="fragment"><span class="ic3-step">🏠</span><strong>Home:</strong> jump to your starting page.</li>
+    <li class="fragment"><span class="ic3-step">⭐</span><strong>Bookmark:</strong> save a page so you can find it later.</li>
+    <li class="fragment"><span class="ic3-step">➕</span><strong>Tabs:</strong> open many pages in one window.</li>
+  </ul>
+</section>
+
+<!-- YOUR TURN -->
+<section data-background-gradient="linear-gradient(160deg,#fff6e9,#fff)">
+  <div class="ic3-yourturn anim-pop">
+    <h3>🙌 Your Turn!</h3>
+    <div class="steps">
+      <p>1️⃣ Open a browser and type a safe website in the <strong>address bar</strong>. 🌐</p>
+      <p>2️⃣ Click a <strong>link</strong>, then press <strong>Back ⬅️</strong>.</p>
+      <p>3️⃣ <strong>Bookmark ⭐</strong> your favorite page!</p>
+    </div>
+  </div>
+</section>
+
+<!-- PART 6: WEB PAGE FEATURES -->
+<section>
+  <span class="ic3-tag teal">Part 6</span>
+  <h2>Standard Web Page Features 📄</h2>
+  <p class="small">Most web pages share the same handy parts:</p>
+  <div class="ic3-grid cols-3">
+    <div class="ic3-tile teal anim-pop"><span class="emoji">🔗</span><span class="label">Links</span><span class="sub">Click to jump pages</span></div>
+    <div class="ic3-tile blue anim-pop d1"><span class="emoji">🖼️</span><span class="label">Images</span><span class="sub">Pictures &amp; photos</span></div>
+    <div class="ic3-tile green anim-pop d2"><span class="emoji">🔘</span><span class="label">Buttons</span><span class="sub">Do an action</span></div>
+    <div class="ic3-tile orange anim-pop d3"><span class="emoji">🔎</span><span class="label">Search box</span><span class="sub">Find things on the site</span></div>
+    <div class="ic3-tile purple anim-pop d4"><span class="emoji">🎬</span><span class="label">Videos</span><span class="sub">Watch &amp; learn</span></div>
+    <div class="ic3-tile pink anim-pop d5"><span class="emoji">📜</span><span class="label">Scroll bar</span><span class="sub">See more below</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Home page &amp; navigation bar 🏠</h2>
+  <div class="ic3-cols">
+    <div class="ic3-callout key anim-pop"><span class="ico">🏠</span><div class="body"><b>Home page</b>The "front door" of a website — the first page you usually see.</div></div>
+    <div class="ic3-callout tip anim-pop d2"><span class="ico">🧭</span><div class="body"><b>Navigation bar</b>A row of menu links (like Home, About, Games) that takes you around the site.</div></div>
+  </div>
+  <div class="win fragment" style="max-width:560px;margin:.3em auto;">
+    <div style="display:flex;gap:10px;background:var(--ic3-green);color:#fff;padding:8px 14px;font-size:.6em;border-radius:8px;">
+      <span>🏠 Home</span><span>🎮 Games</span><span>📚 Learn</span><span>ℹ️ About</span><span>✉️ Contact</span>
+    </div>
+  </div>
+  <p class="center smaller t-muted fragment">☝️ That's a navigation bar!</p>
+</section>
+
+<!-- RECAP -->
+<section data-background-gradient="linear-gradient(160deg,#eafff2,#e6f1ff)">
+  <h2 class="center">Let's Recap! 🌟</h2>
+  <div class="ic3-grid cols-2">
+    <div class="ic3-callout key anim-pop"><span class="ico">🌐</span><div class="body"><b>Internet vs Web</b>Internet = the roads; the Web = the pages riding on them.</div></div>
+    <div class="ic3-callout tip anim-pop d1"><span class="ico">📫</span><div class="body"><b>Addresses</b>IP addresses + DNS find computers; a URL is a web page's address.</div></div>
+    <div class="ic3-callout fun anim-pop d2"><span class="ico">🧭</span><div class="body"><b>Browser tools</b>Back, Forward, Refresh, Home, Bookmark, Tabs &amp; address bar.</div></div>
+    <div class="ic3-callout warn anim-pop d3"><span class="ico">📄</span><div class="body"><b>Web pages</b>Links, images, buttons, a home page &amp; a navigation bar.</div></div>
+  </div>
+  <p class="center fragment t-green"><strong>Quiz time! 🧠⚡</strong></p>
+</section>
+
+<!-- QUIZ -->
+<section data-background-gradient="linear-gradient(160deg,#f6f1ff,#e6f1ff)">
+  <div class="ic3-divider">
+    <span class="ic3-tag purple">Quiz Time!</span>
+    <h2>Show what you know 🏆</h2>
+    <div data-sparky="md" class="anim-wiggle"></div>
+    <p class="small t-muted">Click the answer you think is correct.</p>
+  </div>
+</section>
+
+<section class="quiz-q" data-explain="The Internet links computers worldwide.">
+  <span class="quiz-qnum">Question 1 of 8</span>
+  <h2>What is the Internet?</h2>
+  <div class="q-options">
+    <button class="q-option">One single computer</button>
+    <button class="q-option" data-correct>Millions of computers connected worldwide</button>
+    <button class="q-option">A type of keyboard</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q" data-explain="A browser is the app that shows websites.">
+  <span class="quiz-qnum">Question 2 of 8</span>
+  <h2>What is a web browser?</h2>
+  <div class="q-options">
+    <button class="q-option" data-correct>An app used to look at websites</button>
+    <button class="q-option">A part inside the computer</button>
+    <button class="q-option">A printer setting</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q">
+  <span class="quiz-qnum">Question 3 of 8</span>
+  <h2>Which of these is a web browser?</h2>
+  <div class="q-options">
+    <button class="q-option">Excel</button>
+    <button class="q-option" data-correct>Microsoft Edge</button>
+    <button class="q-option">Recycle Bin</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q" data-explain="A URL is a web page's address.">
+  <span class="quiz-qnum">Question 4 of 8</span>
+  <h2>What is a URL?</h2>
+  <div class="q-options">
+    <button class="q-option">A kind of mouse</button>
+    <button class="q-option" data-correct>The address of a web page</button>
+    <button class="q-option">A music file</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q">
+  <span class="quiz-qnum">Question 5 of 8</span>
+  <h2>Which button takes you to the page you were just on?</h2>
+  <div class="q-options">
+    <button class="q-option" data-correct>Back ⬅️</button>
+    <button class="q-option">Refresh 🔄</button>
+    <button class="q-option">Bookmark ⭐</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q" data-explain="A bookmark saves a page to find later.">
+  <span class="quiz-qnum">Question 6 of 8</span>
+  <h2>What does a bookmark ⭐ do?</h2>
+  <div class="q-options">
+    <button class="q-option">Closes the browser</button>
+    <button class="q-option" data-correct>Saves a page so you can find it later</button>
+    <button class="q-option">Deletes the page</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q" data-explain="You click a hyperlink to jump to another page.">
+  <span class="quiz-qnum">Question 7 of 8</span>
+  <h2>What happens when you click a link (hyperlink)?</h2>
+  <div class="q-options">
+    <button class="q-option">The computer turns off</button>
+    <button class="q-option" data-correct>You jump to another page</button>
+    <button class="q-option">A file gets deleted</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<section class="quiz-q" data-explain="The home page is the front door of a site.">
+  <span class="quiz-qnum">Question 8 of 8</span>
+  <h2>The first, main page of a website is called the…</h2>
+  <div class="q-options">
+    <button class="q-option">Recycle Bin</button>
+    <button class="q-option">Tab</button>
+    <button class="q-option" data-correct>Home page</button>
+  </div>
+  <div class="q-feedback"></div>
+</section>
+
+<!-- RESULT -->
+<section class="quiz-result" data-background-gradient="linear-gradient(160deg,#eafff2,#fff6e9)">
+  <div data-sparky="md" class="anim-bob"></div>
+  <h2>Quiz Complete! 🎉</h2>
+  <div class="big-score"><span data-score>0</span>/<span data-total>8</span></div>
+  <div class="stars">⭐⭐⭐⭐⭐</div>
+  <p class="msg">Great job!</p>
+</section>
+
+<!-- CLOSING -->
+<section data-background-gradient="linear-gradient(160deg,#e6f1ff,#eafff2)">
+  <div class="ic3-title">
+    <div data-sparky="lg" class="anim-bob"></div>
+    <h2>You finished Lesson 5! 🏆</h2>
+    <p class="subtitle">You're a web-surfing star! 🏄</p>
+    <p style="margin-top:.6em;"><a class="ic3-btn ghost" href="lesson-04-computer-software.html">← Back</a>
+       <a class="ic3-btn" href="../index.html">🏠 Course Home</a>
+       <a class="ic3-btn blue" href="lesson-06-digital-communication.html">Next: Communication →</a></p>
+  </div>
+</section>
+
+</div></div>
+<script src="../assets/vendor/reveal/reveal.js"></script>
+<script src="../assets/ic3-quiz.js"></script>
+<script src="../assets/ic3-deck.js"></script>
+</body>
+</html>
